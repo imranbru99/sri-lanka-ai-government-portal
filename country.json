@@ -1,0 +1,1079 @@
+{
+  "name": "Sri Lanka",
+  "slug": "sri-lanka",
+  "iso2": "LK",
+  "accent": "#FFB718",
+  "capital": "Sri Jayawardenepura Kotte",
+  "officialName": "Democratic Socialist Republic of Sri Lanka",
+  "tagline": "Colombo and Sri Jayawardenepura Kotte desks for the nine provinces",
+  "population": "≈21.4 million",
+  "departmentsOnline": 17,
+  "languages": [
+    "Sinhala",
+    "Tamil",
+    "English"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Uses Sri Lankan ministry names under President Dissanayake",
+    "Routes by province, district and divisional secretariat",
+    "Names Suwa Seriya, Aswesuma and the Inland Revenue Department"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "defence",
+    "foreign",
+    "justice"
+  ],
+  "nationalFocus": "Ministry of Health hospitals and Suwa Seriya, school and university administration, and the Inland Revenue Department.",
+  "geo": {
+    "levels": [
+      "Province",
+      "District",
+      "Divisional secretariat"
+    ],
+    "regions": [
+      {
+        "name": "Western Province, Sri Lanka",
+        "districts": [
+          {
+            "name": "Colombo",
+            "areas": [
+              "Colombo",
+              "Dehiwala",
+              "Sri Jayawardenepura Kotte"
+            ]
+          },
+          {
+            "name": "Gampaha",
+            "areas": [
+              "Negombo",
+              "Gampaha"
+            ]
+          },
+          {
+            "name": "Kalutara",
+            "areas": [
+              "Kalutara",
+              "Panadura"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Central Province, Sri Lanka",
+        "districts": [
+          {
+            "name": "Kandy",
+            "areas": [
+              "Kandy",
+              "Gampola"
+            ]
+          },
+          {
+            "name": "Matale",
+            "areas": [
+              "Matale",
+              "Dambulla"
+            ]
+          },
+          {
+            "name": "Nuwara Eliya",
+            "areas": [
+              "Nuwara Eliya",
+              "Hatton"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Southern Province, Sri Lanka",
+        "districts": [
+          {
+            "name": "Galle",
+            "areas": [
+              "Galle",
+              "Hikkaduwa"
+            ]
+          },
+          {
+            "name": "Matara",
+            "areas": [
+              "Matara",
+              "Weligama"
+            ]
+          },
+          {
+            "name": "Hambantota",
+            "areas": [
+              "Hambantota",
+              "Tangalle"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Northern Province, Sri Lanka",
+        "districts": [
+          {
+            "name": "Jaffna",
+            "areas": [
+              "Jaffna",
+              "Chavakachcheri"
+            ]
+          },
+          {
+            "name": "Kilinochchi",
+            "areas": [
+              "Kilinochchi"
+            ]
+          },
+          {
+            "name": "Mannar",
+            "areas": [
+              "Mannar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Eastern Province, Sri Lanka",
+        "districts": [
+          {
+            "name": "Trincomalee",
+            "areas": [
+              "Trincomalee",
+              "Kinniya"
+            ]
+          },
+          {
+            "name": "Batticaloa",
+            "areas": [
+              "Batticaloa",
+              "Kattankudy"
+            ]
+          },
+          {
+            "name": "Ampara",
+            "areas": [
+              "Ampara",
+              "Kalmunai"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "North Western Province",
+        "districts": [
+          {
+            "name": "Kurunegala",
+            "areas": [
+              "Kurunegala",
+              "Kuliyapitiya"
+            ]
+          },
+          {
+            "name": "Puttalam",
+            "areas": [
+              "Puttalam",
+              "Chilaw"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "North Central Province",
+        "districts": [
+          {
+            "name": "Anuradhapura",
+            "areas": [
+              "Anuradhapura",
+              "Medawachchiya"
+            ]
+          },
+          {
+            "name": "Polonnaruwa",
+            "areas": [
+              "Polonnaruwa",
+              "Hingurakgoda"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Uva Province",
+        "districts": [
+          {
+            "name": "Badulla",
+            "areas": [
+              "Badulla",
+              "Bandarawela"
+            ]
+          },
+          {
+            "name": "Monaragala",
+            "areas": [
+              "Monaragala",
+              "Wellawaya"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sabaragamuwa Province",
+        "districts": [
+          {
+            "name": "Ratnapura",
+            "areas": [
+              "Ratnapura",
+              "Balangoda"
+            ]
+          },
+          {
+            "name": "Kegalle",
+            "areas": [
+              "Kegalle",
+              "Mawanella"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Democratic socialist republic with a semi-presidential executive. The president is head of state and government, and the prime minister leads the cabinet in parliament.",
+  "executive": "Checked 2 December 2026: President Anura Kumara Dissanayake is head of state and government. Prime Minister Harini Amarasuriya leads government business in parliament.",
+  "repoDescription": "Citizen desk for Sri Lanka following the cabinet under President Anura Kumara Dissanayake and Prime Minister Harini Amarasuriya, including the health ministry and Suwa Seriya. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.president.gov.lk/",
+    "https://www.pmoffice.gov.lk/",
+    "https://www.health.gov.lk/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health of Sri Lanka",
+      "icon": "HeartPulse",
+      "description": "The Ministry of Health runs the state hospital network, public-health programmes and coordination with the Suwa Seriya ambulance service.",
+      "services": [
+        {
+          "name": "State hospital clinic book",
+          "description": "Book or follow a clinic at a state hospital under the Ministry of Health."
+        },
+        {
+          "name": "Suwa Seriya dispatch",
+          "description": "Use the Suwa Seriya ambulance service for a medical emergency the ministry coordinates."
+        },
+        {
+          "name": "Public-health midwife area",
+          "description": "Find the public-health midwife area for a divisional secretariat."
+        }
+      ],
+      "commonIssues": [
+        "State hospital clinic book does not show the applicant in Sri Lanka",
+        "Suwa Seriya dispatch was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health of Sri Lanka record"
+      ],
+      "documentTips": [
+        "Start State hospital clinic book only after the identity document matches the spelling held by Ministry of Health of Sri Lanka.",
+        "Keep the receipt for Suwa Seriya dispatch; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File State hospital clinic book",
+          "steps": [
+            {
+              "title": "Confirm State hospital clinic book",
+              "body": "Check that Ministry of Health of Sri Lanka is the body that accepts State hospital clinic book for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for State hospital clinic book. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit State hospital clinic book and save the reference number. Use it if you later ask about Public-health midwife area."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education, Higher Education and Vocational Education",
+      "icon": "GraduationCap",
+      "description": "Schools, the University Grants Commission and vocational education sit with this ministry, which Prime Minister Harini Amarasuriya has been closely associated with.",
+      "services": [
+        {
+          "name": "Grade 5 scholarship result",
+          "description": "Check a Grade 5 scholarship result issued through the examinations department."
+        },
+        {
+          "name": "University Grants Commission admission",
+          "description": "Follow a university admission through the University Grants Commission."
+        },
+        {
+          "name": "Vocational course enrolment",
+          "description": "Enrol in a vocational course the ministry's training arm publishes."
+        }
+      ],
+      "commonIssues": [
+        "Grade 5 scholarship result does not show the applicant in Sri Lanka",
+        "University Grants Commission admission was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education, Higher Education and Vocational Education record"
+      ],
+      "documentTips": [
+        "Start Grade 5 scholarship result only after the identity document matches the spelling held by Ministry of Education, Higher Education and Vocational Education.",
+        "Keep the receipt for University Grants Commission admission; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Grade 5 scholarship result",
+          "steps": [
+            {
+              "title": "Confirm Grade 5 scholarship result",
+              "body": "Check that Ministry of Education, Higher Education and Vocational Education is the body that accepts Grade 5 scholarship result for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Grade 5 scholarship result. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Grade 5 scholarship result and save the reference number. Use it if you later ask about Vocational course enrolment."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance, Planning and Economic Development",
+      "icon": "Banknote",
+      "description": "The treasury, the Inland Revenue Department and customs policy are steered by the finance ministry.",
+      "services": [
+        {
+          "name": "Inland Revenue TIN",
+          "description": "Register for a taxpayer identification number with the Inland Revenue Department."
+        },
+        {
+          "name": "Income-tax filing",
+          "description": "File an income-tax return with the Inland Revenue Department."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Lodge a customs declaration with Sri Lanka Customs."
+        }
+      ],
+      "commonIssues": [
+        "Inland Revenue TIN does not show the applicant in Sri Lanka",
+        "Income-tax filing was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance, Planning and Economic Development record"
+      ],
+      "documentTips": [
+        "Start Inland Revenue TIN only after the identity document matches the spelling held by Ministry of Finance, Planning and Economic Development.",
+        "Keep the receipt for Income-tax filing; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inland Revenue TIN",
+          "steps": [
+            {
+              "title": "Confirm Inland Revenue TIN",
+              "body": "Check that Ministry of Finance, Planning and Economic Development is the body that accepts Inland Revenue TIN for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Inland Revenue TIN. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Inland Revenue TIN and save the reference number. Use it if you later ask about Customs declaration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Ministry of Defence",
+      "icon": "Shield",
+      "description": "Defence, and in the current presidency several security functions the president directs, sit with the Ministry of Defence.",
+      "services": [
+        {
+          "name": "Tri-forces recruitment",
+          "description": "Apply to a recruitment notice of the army, navy or air force."
+        },
+        {
+          "name": "Defence land query",
+          "description": "Ask whether a parcel is recorded as defence land before building."
+        },
+        {
+          "name": "Veterans enquiry",
+          "description": "Ask which office records service for a former member of the forces."
+        }
+      ],
+      "commonIssues": [
+        "Tri-forces recruitment does not show the applicant in Sri Lanka",
+        "Defence land query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Defence record"
+      ],
+      "documentTips": [
+        "Start Tri-forces recruitment only after the identity document matches the spelling held by Ministry of Defence.",
+        "Keep the receipt for Defence land query; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tri-forces recruitment",
+          "steps": [
+            {
+              "title": "Confirm Tri-forces recruitment",
+              "body": "Check that Ministry of Defence is the body that accepts Tri-forces recruitment for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Tri-forces recruitment. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Tri-forces recruitment and save the reference number. Use it if you later ask about Veterans enquiry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs, Foreign Employment and Tourism",
+      "icon": "Globe",
+      "description": "Diplomacy, foreign employment agreements and tourism promotion are grouped in this ministry. Passports are issued by the Department of Immigration and Emigration.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Contact a Sri Lankan mission abroad in an emergency."
+        },
+        {
+          "name": "Foreign-employment registration",
+          "description": "Register a foreign-employment departure with the bureau the ministry supervises."
+        },
+        {
+          "name": "Tourism registration",
+          "description": "Register a tourism enterprise the ministry's tourism arm requires."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in Sri Lanka",
+        "Foreign-employment registration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs, Foreign Employment and Tourism record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry of Foreign Affairs, Foreign Employment and Tourism.",
+        "Keep the receipt for Foreign-employment registration; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry of Foreign Affairs, Foreign Employment and Tourism is the body that accepts Consular assistance for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about Tourism registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice and National Integration",
+      "icon": "Scale",
+      "description": "Courts administration, the attorney general's relationship and national integration programmes sit with this ministry.",
+      "services": [
+        {
+          "name": "Court fine payment",
+          "description": "Pay a court fine through the channel the ministry publishes."
+        },
+        {
+          "name": "Legal-aid enquiry",
+          "description": "Ask the legal-aid route for a civil or criminal matter."
+        },
+        {
+          "name": "Integration programme",
+          "description": "Find a national-integration programme open in a district."
+        }
+      ],
+      "commonIssues": [
+        "Court fine payment does not show the applicant in Sri Lanka",
+        "Legal-aid enquiry was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice and National Integration record"
+      ],
+      "documentTips": [
+        "Start Court fine payment only after the identity document matches the spelling held by Ministry of Justice and National Integration.",
+        "Keep the receipt for Legal-aid enquiry; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Court fine payment",
+          "steps": [
+            {
+              "title": "Confirm Court fine payment",
+              "body": "Check that Ministry of Justice and National Integration is the body that accepts Court fine payment for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Court fine payment. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Court fine payment and save the reference number. Use it if you later ask about Integration programme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry of Transport, Highways, Ports and Civil Aviation",
+      "icon": "Train",
+      "description": "Rail, bus regulation, highways, ports and civil aviation are combined in this ministry.",
+      "services": [
+        {
+          "name": "Sri Lanka Railways season ticket",
+          "description": "Buy or renew a Sri Lanka Railways season ticket."
+        },
+        {
+          "name": "Driving licence at the DMT",
+          "description": "Renew a driving licence at the Department of Motor Traffic."
+        },
+        {
+          "name": "Port clearance query",
+          "description": "Ask which papers a shipment needs at the Colombo port."
+        }
+      ],
+      "commonIssues": [
+        "Sri Lanka Railways season ticket does not show the applicant in Sri Lanka",
+        "Driving licence at the DMT was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Transport, Highways, Ports and Civil Aviation record"
+      ],
+      "documentTips": [
+        "Start Sri Lanka Railways season ticket only after the identity document matches the spelling held by Ministry of Transport, Highways, Ports and Civil Aviation.",
+        "Keep the receipt for Driving licence at the DMT; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Sri Lanka Railways season ticket",
+          "steps": [
+            {
+              "title": "Confirm Sri Lanka Railways season ticket",
+              "body": "Check that Ministry of Transport, Highways, Ports and Civil Aviation is the body that accepts Sri Lanka Railways season ticket for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Sri Lanka Railways season ticket. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Sri Lanka Railways season ticket and save the reference number. Use it if you later ask about Port clearance query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture, Livestock, Land and Irrigation",
+      "icon": "Wheat",
+      "description": "Crop programmes, livestock, state land and irrigation schemes such as those in the dry zone sit with this ministry.",
+      "services": [
+        {
+          "name": "Fertiliser quota",
+          "description": "Ask how a farmer registers for a fertiliser issue in a divisional secretariat."
+        },
+        {
+          "name": "Irrigation turn",
+          "description": "Ask the irrigation office about a water turn on a major scheme."
+        },
+        {
+          "name": "State-land permit",
+          "description": "Ask about a state-land permit or grant file."
+        }
+      ],
+      "commonIssues": [
+        "Fertiliser quota does not show the applicant in Sri Lanka",
+        "Irrigation turn was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture, Livestock, Land and Irrigation record"
+      ],
+      "documentTips": [
+        "Start Fertiliser quota only after the identity document matches the spelling held by Ministry of Agriculture, Livestock, Land and Irrigation.",
+        "Keep the receipt for Irrigation turn; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Fertiliser quota",
+          "steps": [
+            {
+              "title": "Confirm Fertiliser quota",
+              "body": "Check that Ministry of Agriculture, Livestock, Land and Irrigation is the body that accepts Fertiliser quota for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Fertiliser quota. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Fertiliser quota and save the reference number. Use it if you later ask about State-land permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "security",
+      "name": "Ministry of Public Security",
+      "icon": "Shield",
+      "description": "The police and public-security policy are directed through this ministry, separate from defence.",
+      "services": [
+        {
+          "name": "Police report",
+          "description": "Obtain a police report from the Sri Lanka Police."
+        },
+        {
+          "name": "Police clearance",
+          "description": "Request a police clearance certificate."
+        },
+        {
+          "name": "Traffic fine query",
+          "description": "Ask how a police traffic fine is recorded and paid."
+        }
+      ],
+      "commonIssues": [
+        "Police report does not show the applicant in Sri Lanka",
+        "Police clearance was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Public Security record"
+      ],
+      "documentTips": [
+        "Start Police report only after the identity document matches the spelling held by Ministry of Public Security.",
+        "Keep the receipt for Police clearance; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Police report",
+          "steps": [
+            {
+              "title": "Confirm Police report",
+              "body": "Check that Ministry of Public Security is the body that accepts Police report for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Police report. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Police report and save the reference number. Use it if you later ask about Traffic fine query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Ministry of Energy",
+      "icon": "Zap",
+      "description": "Electricity and fuel policy, including the relationship with the Ceylon Electricity Board, sit with the energy ministry.",
+      "services": [
+        {
+          "name": "Electricity connection",
+          "description": "Apply for a connection through the utility the ministry oversees."
+        },
+        {
+          "name": "Fuel-price notice",
+          "description": "Read an official fuel-price notice."
+        },
+        {
+          "name": "Renewable permit query",
+          "description": "Ask which permit a rooftop solar installation needs."
+        }
+      ],
+      "commonIssues": [
+        "Electricity connection does not show the applicant in Sri Lanka",
+        "Fuel-price notice was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Energy record"
+      ],
+      "documentTips": [
+        "Start Electricity connection only after the identity document matches the spelling held by Ministry of Energy.",
+        "Keep the receipt for Fuel-price notice; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity connection",
+          "steps": [
+            {
+              "title": "Confirm Electricity connection",
+              "body": "Check that Ministry of Energy is the body that accepts Electricity connection for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Electricity connection. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Electricity connection and save the reference number. Use it if you later ask about Renewable permit query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment",
+      "name": "Ministry of Environment",
+      "icon": "Trees",
+      "description": "Environmental protection, wildlife coordination and climate programmes are this ministry's field.",
+      "services": [
+        {
+          "name": "Environmental clearance",
+          "description": "Apply for environmental clearance before a prescribed project."
+        },
+        {
+          "name": "Wildlife permit",
+          "description": "Ask whether an activity near a protected area needs a permit."
+        },
+        {
+          "name": "Waste complaint",
+          "description": "Report an industrial waste issue to the environment authority."
+        }
+      ],
+      "commonIssues": [
+        "Environmental clearance does not show the applicant in Sri Lanka",
+        "Wildlife permit was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Environment record"
+      ],
+      "documentTips": [
+        "Start Environmental clearance only after the identity document matches the spelling held by Ministry of Environment.",
+        "Keep the receipt for Wildlife permit; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental clearance",
+          "steps": [
+            {
+              "title": "Confirm Environmental clearance",
+              "body": "Check that Ministry of Environment is the body that accepts Environmental clearance for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Environmental clearance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Environmental clearance and save the reference number. Use it if you later ask about Waste complaint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fisheries",
+      "name": "Ministry of Fisheries, Aquatic and Ocean Resources",
+      "icon": "Fish",
+      "description": "Marine and inland fisheries, boat registration and ocean resources are this ministry's mandate.",
+      "services": [
+        {
+          "name": "Fishing-boat registration",
+          "description": "Register a fishing boat with the fisheries department."
+        },
+        {
+          "name": "Fisheries subsidy",
+          "description": "Ask about a fuel or gear subsidy for registered fishers."
+        },
+        {
+          "name": "Export health certificate for fish",
+          "description": "Request the health certificate required to export fish."
+        }
+      ],
+      "commonIssues": [
+        "Fishing-boat registration does not show the applicant in Sri Lanka",
+        "Fisheries subsidy was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Fisheries, Aquatic and Ocean Resources record"
+      ],
+      "documentTips": [
+        "Start Fishing-boat registration only after the identity document matches the spelling held by Ministry of Fisheries, Aquatic and Ocean Resources.",
+        "Keep the receipt for Fisheries subsidy; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Fishing-boat registration",
+          "steps": [
+            {
+              "title": "Confirm Fishing-boat registration",
+              "body": "Check that Ministry of Fisheries, Aquatic and Ocean Resources is the body that accepts Fishing-boat registration for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Fishing-boat registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Fishing-boat registration and save the reference number. Use it if you later ask about Export health certificate for fish."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Ministry of Labour",
+      "icon": "Briefcase",
+      "description": "Labour law, the Employees' Provident Fund relationship and factory inspection sit with the labour ministry.",
+      "services": [
+        {
+          "name": "EPF balance query",
+          "description": "Ask how to read an Employees' Provident Fund balance."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "Lodge a complaint about unpaid wages."
+        },
+        {
+          "name": "Factory inspection follow-up",
+          "description": "Respond to a factory inspection note."
+        }
+      ],
+      "commonIssues": [
+        "EPF balance query does not show the applicant in Sri Lanka",
+        "Labour complaint was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Labour record"
+      ],
+      "documentTips": [
+        "Start EPF balance query only after the identity document matches the spelling held by Ministry of Labour.",
+        "Keep the receipt for Labour complaint; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File EPF balance query",
+          "steps": [
+            {
+              "title": "Confirm EPF balance query",
+              "body": "Check that Ministry of Labour is the body that accepts EPF balance query for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for EPF balance query. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit EPF balance query and save the reference number. Use it if you later ask about Factory inspection follow-up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "women",
+      "name": "Ministry of Women and Child Affairs",
+      "icon": "Users",
+      "description": "Women's and children's programmes, including probation coordination, are this ministry's work.",
+      "services": [
+        {
+          "name": "Child-rights referral",
+          "description": "Refer a child-protection concern to the probation and child-care route."
+        },
+        {
+          "name": "Women's bureau programme",
+          "description": "Join a Women's Bureau programme in a district."
+        },
+        {
+          "name": "Early-childhood centre registration",
+          "description": "Register an early-childhood centre the ministry oversees."
+        }
+      ],
+      "commonIssues": [
+        "Child-rights referral does not show the applicant in Sri Lanka",
+        "Women's bureau programme was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Women and Child Affairs record"
+      ],
+      "documentTips": [
+        "Start Child-rights referral only after the identity document matches the spelling held by Ministry of Women and Child Affairs.",
+        "Keep the receipt for Women's bureau programme; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Child-rights referral",
+          "steps": [
+            {
+              "title": "Confirm Child-rights referral",
+              "body": "Check that Ministry of Women and Child Affairs is the body that accepts Child-rights referral for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Child-rights referral. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Child-rights referral and save the reference number. Use it if you later ask about Early-childhood centre registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "culture",
+      "name": "Ministry of Buddhasasana, Religious and Cultural Affairs",
+      "icon": "Landmark",
+      "description": "Buddhist affairs, other religious affairs and cultural heritage are grouped in this ministry.",
+      "services": [
+        {
+          "name": "Heritage monument consent",
+          "description": "Ask for consent before work on a protected monument."
+        },
+        {
+          "name": "Religious festival support",
+          "description": "Apply for published support for a religious cultural event."
+        },
+        {
+          "name": "Archaeological impact query",
+          "description": "Ask whether a site needs an archaeological assessment."
+        }
+      ],
+      "commonIssues": [
+        "Heritage monument consent does not show the applicant in Sri Lanka",
+        "Religious festival support was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Buddhasasana, Religious and Cultural Affairs record"
+      ],
+      "documentTips": [
+        "Start Heritage monument consent only after the identity document matches the spelling held by Ministry of Buddhasasana, Religious and Cultural Affairs.",
+        "Keep the receipt for Religious festival support; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Heritage monument consent",
+          "steps": [
+            {
+              "title": "Confirm Heritage monument consent",
+              "body": "Check that Ministry of Buddhasasana, Religious and Cultural Affairs is the body that accepts Heritage monument consent for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Heritage monument consent. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Heritage monument consent and save the reference number. Use it if you later ask about Archaeological impact query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital",
+      "name": "Ministry of Digital Economy",
+      "icon": "Radio",
+      "description": "Digital government, including identity and online payments the state is expanding, is coordinated by this ministry.",
+      "services": [
+        {
+          "name": "Digital identity enrolment",
+          "description": "Enrol for the digital identity service the ministry is rolling out."
+        },
+        {
+          "name": "Government online payment",
+          "description": "Pay a published government fee through the official digital channel."
+        },
+        {
+          "name": "Digital-economy registration",
+          "description": "Register a digital service provider where the ministry requires it."
+        }
+      ],
+      "commonIssues": [
+        "Digital identity enrolment does not show the applicant in Sri Lanka",
+        "Government online payment was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Digital Economy record"
+      ],
+      "documentTips": [
+        "Start Digital identity enrolment only after the identity document matches the spelling held by Ministry of Digital Economy.",
+        "Keep the receipt for Government online payment; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Digital identity enrolment",
+          "steps": [
+            {
+              "title": "Confirm Digital identity enrolment",
+              "body": "Check that Ministry of Digital Economy is the body that accepts Digital identity enrolment for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Digital identity enrolment. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Digital identity enrolment and save the reference number. Use it if you later ask about Digital-economy registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "immigration",
+      "name": "Department of Immigration and Emigration",
+      "icon": "Plane",
+      "description": "Passports, visas and border control are the Department of Immigration and Emigration's work, even when a minister holds the portfolio.",
+      "services": [
+        {
+          "name": "Sri Lankan passport",
+          "description": "Apply for a passport at the Department of Immigration and Emigration."
+        },
+        {
+          "name": "Visa extension",
+          "description": "Apply to extend a visa before it expires."
+        },
+        {
+          "name": "ETA check",
+          "description": "Check whether a visitor needs an electronic travel authorisation."
+        }
+      ],
+      "commonIssues": [
+        "Sri Lankan passport does not show the applicant in Sri Lanka",
+        "Visa extension was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Immigration and Emigration record"
+      ],
+      "documentTips": [
+        "Start Sri Lankan passport only after the identity document matches the spelling held by Department of Immigration and Emigration.",
+        "Keep the receipt for Visa extension; local counters in Sri Lanka ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Sri Lankan passport",
+          "steps": [
+            {
+              "title": "Confirm Sri Lankan passport",
+              "body": "Check that Department of Immigration and Emigration is the body that accepts Sri Lankan passport for a resident of Sri Lanka, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Sri Lankan passport. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Sri Lankan passport and save the reference number. Use it if you later ask about ETA check."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
